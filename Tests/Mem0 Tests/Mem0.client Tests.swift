@@ -32,7 +32,7 @@
             do {
                 _ = try await mem0.v2.profiles.jobs.create(
                     .init(idempotencyKey: "once"),
-                    .init(operation: .trigger, entityType: "user", entityId: "alice")
+                    .init(operation: .trigger, entityId: "alice")
                 )
             } catch {
                 asked.withLock { #expect($0.count == 1) }

@@ -35,6 +35,6 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## The description
 
-`Sources/Mem0/Generated` is written from Mem0's own OpenAPI description, 68 operations, kept at `Tests/Fixtures/openapi.json`: [docs/openapi.json of mem0ai/mem0](https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/docs/openapi.json), commit `01e71093f862`, read on 25 December 2026. It is Apache 2.0; the licence is kept beside it at `Tests/Fixtures/openapi.LICENSE`.
+`Sources/Mem0/Generated` and `Sources/Mem0 Types/Generated` are written from Mem0's own OpenAPI description, 68 operations, kept at `Tests/Fixtures/openapi.json`: [docs/openapi.json of mem0ai/mem0](https://github.com/mem0ai/mem0/blob/01e71093f862b7a76d83384433f7be3a955da06e/docs/openapi.json), commit `01e71093f862`, read on 25 December 2026. It is Apache 2.0; the licence is kept beside it at `Tests/Fixtures/openapi.LICENSE`.
 
 `swift run --traits Generator "Mem0 Generator" generate` writes it again, and `... coverage` lists what is missing.

@@ -3,6 +3,7 @@ import HTTP
 import HTTP_Router
 import HTTP_Router_Interface
 import JSON
+import JSON_IETF_RFC_9562
 import Mem0
 import Mem0_Test_Support
 import Testing
@@ -44,7 +45,7 @@ extension Mem0.API.Test.Unit {
         #expect(request.messages.count == 2)
         let requestAgain = try Self.written(request)
         #expect(requestAgain == request)
-        #expect(reply.eventId == "2c4d1f44-4f7b-4b2f-9f6e-7b5b4f5a1234")
+        #expect(reply.eventId?.text == "2c4d1f44-4f7b-4b2f-9f6e-7b5b4f5a1234")
         let replyAgain = try Self.written(reply)
         #expect(replyAgain == reply)
     }
@@ -98,7 +99,7 @@ extension Mem0.API.Test.Unit {
             target: "/v1/ping/"
         ),
         (
-            call: Mem0.API.Call.v1(.memories(.getMemoryId(.init(memoryId: "abc")))),
+            call: Mem0.API.Call.v1(.memories(.getMemoryId(.init(memoryId: .init(text: "abc"))))),
             target: "/v1/memories/abc/"
         ),
     ])

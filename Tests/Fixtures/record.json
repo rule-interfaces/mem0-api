@@ -233,6 +233,7 @@
     "Mem0.API.V2.Profiles.Jobs.Reply.Get.Job",
     "Mem0.API.V2.Profiles.Jobs.Reply.Get.Job.Status",
     "Mem0.API.V2.Profiles.Jobs.Request.Create",
+    "Mem0.API.V2.Profiles.Jobs.Request.Create.EntityType",
     "Mem0.API.V2.Profiles.Jobs.Request.Create.Operation",
     "Mem0.API.V2.Profiles.Jobs.Request.CreateHeaders",
     "Mem0.API.V2.Profiles.Jobs.Request.CreateHeaders.Values",
