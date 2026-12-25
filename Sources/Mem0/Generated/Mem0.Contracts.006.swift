@@ -2,6 +2,7 @@ public import Coder
 import Form_IETF_RFC_3339
 import Form_IETF_RFC_4122
 public import HTTP
+import HTTP_Router
 import HTTP_Router_Form
 public import HTTP_Router_Interface
 public import HTTP_Router_JSON

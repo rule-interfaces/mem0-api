@@ -1,5 +1,6 @@
 public import Coder
 public import HTTP
+import HTTP_Router
 public import HTTP_Router_Interface
 public import HTTP_Router_JSON
 public import IETF_RFC_3339
