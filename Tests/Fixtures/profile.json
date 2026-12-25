@@ -1,0 +1,5 @@
+{
+  "namespace": "Mem0",
+  "oneModule": true,
+  "operations": {"POST /api/v1/webhooks/projects/{project_id}/": "create"}
+}
