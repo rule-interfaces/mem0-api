@@ -14,7 +14,6 @@
                 IETF.RFC.`9110`.Message.Response(status: .init(202), headers: [], content: [])
             }
             let token: Mem0.Token = "secret"
-            // The client is a value of closures and texts: the origin and each header build theirs once.
             Self.record("Mem0.client(token:over:)", expected: 13) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try Mem0.client(token: token, over: network))
