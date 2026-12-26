@@ -1,7 +1,6 @@
 public import Mem0
 
 extension Mem0.API {
-    @frozen
     public enum Laws {}
 }
 
