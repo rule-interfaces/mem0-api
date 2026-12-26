@@ -3,17 +3,17 @@ public import Mem0_Types
 
 extension Mem0.Path.Api.V1.Orgs.Org {
     public struct Project: Sendable {
-        let contract: Mem0Contracts.API
-        let orgId: String
-        let projectId: String
+        package let contract: Mem0Contracts.API
+        package let orgId: String
+        package let projectId: String
     }
 }
 
+extension Mem0.Path.Api.V1.Orgs.Org {
+    public func project(_ projectId: String) -> Mem0.Path.Api.V1.Orgs.Org.Project { .init(contract: contract, orgId: orgId, projectId: projectId) }
+}
+
 extension Mem0.Path.Api.V1.Orgs.Org.Project {
-    public var members: Mem0.Path.Api.V1.Orgs.Org.Project.Members { .init(contract: contract, orgId: orgId, projectId: projectId) }
-
-    public var dream: Mem0.Path.Api.V1.Orgs.Org.Project.Dream { .init(contract: contract, orgId: orgId, projectId: projectId) }
-
     public func get() async throws(Mem0.Failure) -> Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Reply.Get {
         try await self.contract.api.v1.orgs.organizations.projects.get(orgId: self.orgId, projectId: self.projectId)
     }

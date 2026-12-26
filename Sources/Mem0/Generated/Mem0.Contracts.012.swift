@@ -25,9 +25,9 @@ extension Mem0Contracts.API.V1 {
             var events: Mem0Contracts.API.V1.Memories.Events { get }
             var search: Mem0Contracts.API.V1.Memories.Search { get }
             var history: Mem0Contracts.API.V1.Memories.History { get }
-            func get(_ query: Mem0Contracts.API.V1.Memories.Request.GetQueryQuery) async throws(Mem0.Failure) -> Mem0Contracts.API.V1.Memories.Reply.GetQuery
+            func get(_ query: Mem0Contracts.API.V1.Memories.Request.GetQuery) async throws(Mem0.Failure) -> Mem0Contracts.API.V1.Memories.Reply.GetQuery
             func create(_ request: Mem0Contracts.API.V1.Memories.Request.Create) async throws(Mem0.Failure) -> Mem0Contracts.API.V1.Memories.Reply.Create
-            func delete(_ query: Mem0Contracts.API.V1.Memories.Request.DeleteQueryQuery) async throws(Mem0.Failure) -> Mem0Contracts.API.V1.Memories.Reply.DeleteQuery
+            func delete(_ query: Mem0Contracts.API.V1.Memories.Request.DeleteQuery) async throws(Mem0.Failure) -> Mem0Contracts.API.V1.Memories.Reply.DeleteQuery
             func get(
                 entityType: String,
                 entityId: String,
@@ -54,7 +54,7 @@ extension Mem0Contracts.API.V1.Memories.GetQuery: HTTP.Operation {
         .get
         "v1/memories"
         HTTP.Segment("")
-        HTTP.Query.form(Mem0Contracts.API.V1.Memories.Request.GetQueryQuery.self)
+        HTTP.Query.form(Mem0Contracts.API.V1.Memories.Request.GetQuery.self)
     }
 }
 
@@ -74,7 +74,7 @@ extension Mem0Contracts.API.V1.Memories.DeleteQuery: HTTP.Operation {
         .delete
         "v1/memories"
         HTTP.Segment("")
-        HTTP.Query.form(Mem0Contracts.API.V1.Memories.Request.DeleteQueryQuery.self)
+        HTTP.Query.form(Mem0Contracts.API.V1.Memories.Request.DeleteQuery.self)
     }
 }
 
@@ -128,7 +128,7 @@ extension Mem0Contracts.API.V1.Memories {
 
 extension Mem0Contracts.API.V1.Memories.Request {
     @Form(keys: .snake)
-    public struct GetQueryQuery: Hashable, Sendable, Form.Coded {
+    public struct GetQuery: Hashable, Sendable, Form.Coded {
         public var userId: String?
         public var agentId: String?
         public var appId: String?
@@ -253,7 +253,7 @@ extension Mem0Contracts.API.V1.Memories.Request {
 
 extension Mem0Contracts.API.V1.Memories.Request {
     @Form(keys: .snake)
-    public struct DeleteQueryQuery: Hashable, Sendable, Form.Coded {
+    public struct DeleteQuery: Hashable, Sendable, Form.Coded {
         public var userId: String?
         public var agentId: String?
         public var appId: String?

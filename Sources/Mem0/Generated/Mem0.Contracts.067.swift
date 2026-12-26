@@ -3,8 +3,12 @@ public import Mem0_Types
 
 extension Mem0.Path.V1 {
     public struct Runs: Sendable {
-        let contract: Mem0Contracts.API
+        package let contract: Mem0Contracts.API
     }
+}
+
+extension Mem0.Path.V1 {
+    public var runs: Mem0.Path.V1.Runs { .init(contract: contract) }
 }
 
 extension Mem0.Path.V1.Runs {

@@ -2,8 +2,12 @@ public import Mem0_Types
 
 extension Mem0.Path.Api.V1.Orgs {
     public struct Organizations: Sendable {
-        let contract: Mem0Contracts.API
+        package let contract: Mem0Contracts.API
     }
+}
+
+extension Mem0.Path.Api.V1.Orgs {
+    public var organizations: Mem0.Path.Api.V1.Orgs.Organizations { .init(contract: contract) }
 }
 
 extension Mem0.Path.Api.V1.Orgs.Organizations {

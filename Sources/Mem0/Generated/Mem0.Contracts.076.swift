@@ -4,9 +4,13 @@ public import Mem0_Types
 
 extension Mem0.Path.V1.Memory {
     public struct History: Sendable {
-        let contract: Mem0Contracts.API
-        let memoryId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>
+        package let contract: Mem0Contracts.API
+        package let memoryId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>
     }
+}
+
+extension Mem0.Path.V1.Memory {
+    public var history: Mem0.Path.V1.Memory.History { .init(contract: contract, memoryId: memoryId) }
 }
 
 extension Mem0.Path.V1.Memory.History {

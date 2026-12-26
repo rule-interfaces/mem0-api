@@ -2,10 +2,14 @@ public import Mem0_Types
 
 extension Mem0.Path.V1.Memories {
     public struct Item: Sendable {
-        let contract: Mem0Contracts.API
-        let entityType: String
-        let entityId: String
+        package let contract: Mem0Contracts.API
+        package let entityType: String
+        package let entityId: String
     }
+}
+
+extension Mem0.Path.V1.Memories {
+    public func callAsFunction(_ entityType: String, _ entityId: String) -> Mem0.Path.V1.Memories.Item { .init(contract: contract, entityType: entityType, entityId: entityId) }
 }
 
 extension Mem0.Path.V1.Memories.Item {

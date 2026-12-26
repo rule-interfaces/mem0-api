@@ -2,11 +2,15 @@ public import Mem0_Types
 
 extension Mem0.Path.Api.V1.Orgs.Org.Project.Dream.MemoryStep {
     public struct Sources: Sendable {
-        let contract: Mem0Contracts.API
-        let orgId: String
-        let projectId: String
-        let memoryId: String
+        package let contract: Mem0Contracts.API
+        package let orgId: String
+        package let projectId: String
+        package let memoryId: String
     }
+}
+
+extension Mem0.Path.Api.V1.Orgs.Org.Project.Dream.MemoryStep {
+    public var sources: Mem0.Path.Api.V1.Orgs.Org.Project.Dream.MemoryStep.Sources { .init(contract: contract, orgId: orgId, projectId: projectId, memoryId: memoryId) }
 }
 
 extension Mem0.Path.Api.V1.Orgs.Org.Project.Dream.MemoryStep.Sources {

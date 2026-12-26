@@ -2,13 +2,15 @@ public import Mem0_Types
 
 extension Mem0.Path.V2 {
     public struct Memories: Sendable {
-        let contract: Mem0Contracts.API
+        package let contract: Mem0Contracts.API
     }
 }
 
-extension Mem0.Path.V2.Memories {
-    public var search: Mem0.Path.V2.Memories.Search { .init(contract: contract) }
+extension Mem0.Path.V2 {
+    public var memories: Mem0.Path.V2.Memories { .init(contract: contract) }
+}
 
+extension Mem0.Path.V2.Memories {
     public func create(
         filters: Mem0Contracts.API.V2.Memories.Request.Create.Filters,
         fields: [String]? = nil,

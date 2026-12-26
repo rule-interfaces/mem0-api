@@ -2,8 +2,12 @@ public import Mem0_Types
 
 extension Mem0.Path.V1.Entities {
     public struct Filters: Sendable {
-        let contract: Mem0Contracts.API
+        package let contract: Mem0Contracts.API
     }
+}
+
+extension Mem0.Path.V1.Entities {
+    public var filters: Mem0.Path.V1.Entities.Filters { .init(contract: contract) }
 }
 
 extension Mem0.Path.V1.Entities.Filters {

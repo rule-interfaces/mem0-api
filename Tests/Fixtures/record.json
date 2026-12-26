@@ -69,6 +69,140 @@
     "PUT /v1/batch/": "v1.batch.replace",
     "PUT /v1/memories/{memory_id}/": "v1.memory(_:).replace"
   },
+  "cases": {
+    "Mem0.API.Api.V1.Orgs.Organizations.Projects.Dream.Activity.Reply.Get.Results.Transition": {
+      "merged": "merged",
+      "superseded": "superseded"
+    },
+    "Mem0.API.Api.V1.Orgs.Organizations.Projects.Dream.Config.Reply.Get.Config.ReflectionMode": {
+      "batch": "batch",
+      "direct": "direct"
+    },
+    "Mem0.API.Api.V1.Orgs.Organizations.Projects.Dream.Config.Reply.Update.Config.ReflectionMode": {
+      "batch": "batch",
+      "direct": "direct"
+    },
+    "Mem0.API.Api.V1.Orgs.Organizations.Projects.Dream.Config.Request.Update.ReflectionMode": {
+      "batch": "batch",
+      "direct": "direct"
+    },
+    "Mem0.API.Api.V1.Orgs.Organizations.Projects.Dream.Memory.Sources.Reply.Get.Sources.LifecycleState": {
+      "active": "active",
+      "merged": "merged",
+      "superseded": "superseded"
+    },
+    "Mem0.API.Api.V1.Webhooks.Projects.Request.Create.EventTypes": {
+      "ingest_job_cancelled": "ingestJobCancelled",
+      "ingest_job_completed": "ingestJobCompleted",
+      "ingest_job_failed": "ingestJobFailed",
+      "ingest_job_partially_completed": "ingestJobPartiallyCompleted",
+      "memory_add": "memoryAdd",
+      "memory_categorize": "memoryCategorize",
+      "memory_delete": "memoryDelete",
+      "memory_update": "memoryUpdate"
+    },
+    "Mem0.API.Api.V1.Webhooks.Request.Replace.EventTypes": {
+      "ingest_job_cancelled": "ingestJobCancelled",
+      "ingest_job_completed": "ingestJobCompleted",
+      "ingest_job_failed": "ingestJobFailed",
+      "ingest_job_partially_completed": "ingestJobPartiallyCompleted",
+      "memory_add": "memoryAdd",
+      "memory_categorize": "memoryCategorize",
+      "memory_delete": "memoryDelete",
+      "memory_update": "memoryUpdate"
+    },
+    "Mem0.API.V1.Entities.Reply.Get.Results.TypeValue": {
+      "agent": "agent",
+      "app": "app",
+      "run": "run",
+      "user": "user"
+    },
+    "Mem0.API.V1.Event.Reply.Get.Status": {
+      "FAILED": "failed",
+      "PENDING": "pending",
+      "RUNNING": "running",
+      "SUCCEEDED": "succeeded"
+    },
+    "Mem0.API.V1.Events.Reply.Get.Results.Status": {
+      "FAILED": "failed",
+      "PENDING": "pending",
+      "RUNNING": "running",
+      "SUCCEEDED": "succeeded"
+    },
+    "Mem0.API.V1.Feedback.Reply.Create.Feedback": {
+      "NEGATIVE": "negative",
+      "POSITIVE": "positive",
+      "VERY_NEGATIVE": "veryNegative"
+    },
+    "Mem0.API.V1.Feedback.Request.Create.Feedback": {
+      "NEGATIVE": "negative",
+      "POSITIVE": "positive",
+      "VERY_NEGATIVE": "veryNegative"
+    },
+    "Mem0.API.V1.Memories.Events.Reply.Get.Results.Event": {
+      "ADD": "add",
+      "DELETE": "delete",
+      "UPDATE": "update"
+    },
+    "Mem0.API.V1.Memories.History.Reply.List.Event": {
+      "ADD": "add",
+      "DELETE": "delete",
+      "UPDATE": "update"
+    },
+    "Mem0.API.V1.Memories.History.Reply.List.Input.Role": {
+      "assistant": "assistant",
+      "user": "user"
+    },
+    "Mem0.API.V1.Memories.Reply.Create": {
+      "object": "object",
+      "object[]": "list"
+    },
+    "Mem0.API.V1.Memories.Reply.GetQuery": {
+      "object": "object",
+      "object[]": "list"
+    },
+    "Mem0.API.V1.Memories.Search.Reply.Create": {
+      "object": "object",
+      "object[]": "list"
+    },
+    "Mem0.API.V2.Entities.Profile.Reply.Get.Status": {
+      "failed": "failed",
+      "insufficient_data": "insufficientData",
+      "not_enabled": "notEnabled",
+      "pending": "pending",
+      "succeeded": "succeeded"
+    },
+    "Mem0.API.V2.Profiles.Jobs.Reply.Get.Job.Status": {
+      "CANCELLED": "cancelled",
+      "FAILED": "failed",
+      "PARTIALLY_SUCCEEDED": "partiallySucceeded",
+      "QUEUED": "queued",
+      "RUNNING": "running",
+      "SUCCEEDED": "succeeded"
+    },
+    "Mem0.API.V2.Profiles.Jobs.Request.Create.EntityType": {
+      "user": "user"
+    },
+    "Mem0.API.V2.Profiles.Jobs.Request.Create.Operation": {
+      "sample": "sample",
+      "trigger": "trigger"
+    },
+    "Mem0.API.V3.Memories.Add.Reply.Create.Status": {
+      "FAILED": "failed",
+      "PENDING": "pending",
+      "SUCCEEDED": "succeeded"
+    },
+    "Mem0.API.V3.Memories.Add.Request.Create.Messages.Role": {
+      "assistant": "assistant",
+      "system": "system",
+      "user": "user"
+    },
+    "Mem0.API.V3.Memories.Search.Request.Create.ReferenceDate": {
+      "integer": "integer",
+      "number": "number",
+      "string": "text"
+    }
+  },
   "nested": [
     "Mem0.API.Api.V1.Orgs.Organizations.Members.Reply.Create",
     "Mem0.API.Api.V1.Orgs.Organizations.Members.Reply.Delete",
@@ -198,9 +332,9 @@
     "Mem0.API.V1.Memories.Reply.Replace",
     "Mem0.API.V1.Memories.Request.Create",
     "Mem0.API.V1.Memories.Request.DeleteMemoryIdQuery",
-    "Mem0.API.V1.Memories.Request.DeleteQueryQuery",
+    "Mem0.API.V1.Memories.Request.DeleteQuery",
     "Mem0.API.V1.Memories.Request.GetEntityTypeQuery",
-    "Mem0.API.V1.Memories.Request.GetQueryQuery",
+    "Mem0.API.V1.Memories.Request.GetQuery",
     "Mem0.API.V1.Memories.Request.Replace",
     "Mem0.API.V1.Memories.Search.Reply.Create",
     "Mem0.API.V1.Memories.Search.Reply.Create.List",

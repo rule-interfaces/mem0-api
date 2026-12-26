@@ -3,8 +3,12 @@ public import Mem0_Types
 
 extension Mem0.Path.V3.Memories {
     public struct Search: Sendable {
-        let contract: Mem0Contracts.API
+        package let contract: Mem0Contracts.API
     }
+}
+
+extension Mem0.Path.V3.Memories {
+    public var search: Mem0.Path.V3.Memories.Search { .init(contract: contract) }
 }
 
 extension Mem0.Path.V3.Memories.Search {

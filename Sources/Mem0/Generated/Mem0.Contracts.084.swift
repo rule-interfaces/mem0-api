@@ -2,9 +2,13 @@ public import Mem0_Types
 
 extension Mem0.Path.V2.Profiles {
     public struct Job: Sendable {
-        let contract: Mem0Contracts.API
-        let jobId: String
+        package let contract: Mem0Contracts.API
+        package let jobId: String
     }
+}
+
+extension Mem0.Path.V2.Profiles {
+    public func job(_ jobId: String) -> Mem0.Path.V2.Profiles.Job { .init(contract: contract, jobId: jobId) }
 }
 
 extension Mem0.Path.V2.Profiles.Job {

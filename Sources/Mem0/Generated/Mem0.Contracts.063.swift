@@ -5,17 +5,15 @@ public import Mem0_Types
 
 extension Mem0.Path.V1 {
     public struct Memories: Sendable {
-        let contract: Mem0Contracts.API
+        package let contract: Mem0Contracts.API
     }
 }
 
+extension Mem0.Path.V1 {
+    public var memories: Mem0.Path.V1.Memories { .init(contract: contract) }
+}
+
 extension Mem0.Path.V1.Memories {
-    public var events: Mem0.Path.V1.Memories.Events { .init(contract: contract) }
-
-    public var search: Mem0.Path.V1.Memories.Search { .init(contract: contract) }
-
-    public func callAsFunction(_ entityType: String, _ entityId: String) -> Mem0.Path.V1.Memories.Item { .init(contract: contract, entityType: entityType, entityId: entityId) }
-
     public func get(
         userId: String? = nil,
         agentId: String? = nil,
@@ -34,7 +32,7 @@ extension Mem0.Path.V1.Memories {
         endDate: String? = nil
     ) async throws(Mem0.Failure) -> Mem0Contracts.API.V1.Memories.Reply.GetQuery {
         try await self.contract.v1.memories.get(
-            Mem0Contracts.API.V1.Memories.Request.GetQueryQuery(
+            Mem0Contracts.API.V1.Memories.Request.GetQuery(
                 userId: userId,
                 agentId: agentId,
                 appId: appId,
@@ -112,7 +110,7 @@ extension Mem0.Path.V1.Memories {
         projectId: String? = nil
     ) async throws(Mem0.Failure) -> Mem0Contracts.API.V1.Memories.Reply.DeleteQuery {
         try await self.contract.v1.memories.delete(
-            Mem0Contracts.API.V1.Memories.Request.DeleteQueryQuery(userId: userId, agentId: agentId, appId: appId, runId: runId, metadata: metadata, orgId: orgId, projectId: projectId)
+            Mem0Contracts.API.V1.Memories.Request.DeleteQuery(userId: userId, agentId: agentId, appId: appId, runId: runId, metadata: metadata, orgId: orgId, projectId: projectId)
         )
     }
 }

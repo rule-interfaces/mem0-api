@@ -126,7 +126,6 @@ let package = Package(
                 .product(name: "HTTP Client Interface", package: "http-client"),
                 .product(name: "Byte", package: "byte"),
                 .product(name: "JSON", package: "json"),
-                .product(name: "JSON IETF RFC 9562", package: "json"),
                 .product(name: "IETF RFC 9110", package: "ietf-rfc-9110"),
             ]
         ),

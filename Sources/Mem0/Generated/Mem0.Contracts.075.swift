@@ -6,14 +6,16 @@ public import Mem0_Types
 
 extension Mem0.Path.V1 {
     public struct Memory: Sendable {
-        let contract: Mem0Contracts.API
-        let memoryId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>
+        package let contract: Mem0Contracts.API
+        package let memoryId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>
     }
 }
 
-extension Mem0.Path.V1.Memory {
-    public var history: Mem0.Path.V1.Memory.History { .init(contract: contract, memoryId: memoryId) }
+extension Mem0.Path.V1 {
+    public func memory(_ memoryId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>) -> Mem0.Path.V1.Memory { .init(contract: contract, memoryId: memoryId) }
+}
 
+extension Mem0.Path.V1.Memory {
     public func get() async throws(Mem0.Failure) -> Mem0Contracts.API.V1.Memories.Reply.GetMemoryId { try await self.contract.v1.memories.get(memoryId: self.memoryId) }
 
     public func replace(

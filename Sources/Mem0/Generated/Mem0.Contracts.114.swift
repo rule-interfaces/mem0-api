@@ -2,9 +2,13 @@ public import Mem0_Types
 
 extension Mem0.Path.Api.V1 {
     public struct Webhook: Sendable {
-        let contract: Mem0Contracts.API
-        let webhookId: String
+        package let contract: Mem0Contracts.API
+        package let webhookId: String
     }
+}
+
+extension Mem0.Path.Api.V1 {
+    public func webhook(_ webhookId: String) -> Mem0.Path.Api.V1.Webhook { .init(contract: contract, webhookId: webhookId) }
 }
 
 extension Mem0.Path.Api.V1.Webhook {

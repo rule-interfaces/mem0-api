@@ -4,9 +4,13 @@ public import Mem0_Types
 
 extension Mem0.Path.V1 {
     public struct EventStep: Sendable {
-        let contract: Mem0Contracts.API
-        let eventId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>
+        package let contract: Mem0Contracts.API
+        package let eventId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>
     }
+}
+
+extension Mem0.Path.V1 {
+    public func event(_ eventId: Coder::Coder.Text<IETF.RFC.`9562`.UUID>) -> Mem0.Path.V1.EventStep { .init(contract: contract, eventId: eventId) }
 }
 
 extension Mem0.Path.V1.EventStep {

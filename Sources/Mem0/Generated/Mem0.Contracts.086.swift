@@ -2,10 +2,14 @@ public import Mem0_Types
 
 extension Mem0.Path.V2.Entity {
     public struct Profile: Sendable {
-        let contract: Mem0Contracts.API
-        let entityType: String
-        let entityId: String
+        package let contract: Mem0Contracts.API
+        package let entityType: String
+        package let entityId: String
     }
+}
+
+extension Mem0.Path.V2.Entity {
+    public var profile: Mem0.Path.V2.Entity.Profile { .init(contract: contract, entityType: entityType, entityId: entityId) }
 }
 
 extension Mem0.Path.V2.Entity.Profile {

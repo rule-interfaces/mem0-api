@@ -2,8 +2,12 @@ public import Mem0_Types
 
 extension Mem0.Path.V1.Memories {
     public struct Events: Sendable {
-        let contract: Mem0Contracts.API
+        package let contract: Mem0Contracts.API
     }
+}
+
+extension Mem0.Path.V1.Memories {
+    public var events: Mem0.Path.V1.Memories.Events { .init(contract: contract) }
 }
 
 extension Mem0.Path.V1.Memories.Events {
