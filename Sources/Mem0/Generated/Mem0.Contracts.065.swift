@@ -12,6 +12,7 @@ extension Mem0.Path.V1.Memories {
 }
 
 extension Mem0.Path.V1.Memories.Search {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func create(
         query: String,
         agentId: String? = nil,

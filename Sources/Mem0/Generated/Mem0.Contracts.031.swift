@@ -107,7 +107,7 @@ extension Mem0Contracts.API.V3.Memories {
 }
 
 extension Mem0Contracts.API.V3.Memories.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Create: Hashable, Sendable, JSON.Coded {
         public var count: Int64
         public var results: [Mem0Contracts.API.V3.Memories.Reply.Create.Results]

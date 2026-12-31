@@ -13,5 +13,6 @@ extension Mem0.Path.V1.Entities {
 }
 
 extension Mem0.Path.V1.Entities.Item {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func delete() async throws(Mem0.Failure) -> Mem0Contracts.API.V1.Entities.Reply.Delete { try await self.contract.v1.entities.delete(entityType: self.entityType, entityId: self.entityId) }
 }

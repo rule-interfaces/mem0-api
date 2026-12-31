@@ -11,6 +11,7 @@ extension Mem0.Path.V2.Memories {
 }
 
 extension Mem0.Path.V2.Memories.Search {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func create(
         query: String,
         filters: Mem0Contracts.API.V2.Memories.Search.Request.Create.Filters,

@@ -61,7 +61,7 @@ extension Mem0Contracts.API.V1.Memories.Events {
 }
 
 extension Mem0Contracts.API.V1.Memories.Events.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Get: Hashable, Sendable, JSON.Coded {
         public var count: Int64
         public var results: [Mem0Contracts.API.V1.Memories.Events.Reply.Get.Results]

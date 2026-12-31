@@ -53,7 +53,7 @@ extension Mem0Contracts.API.V2.Profiles.Jobs {
 }
 
 extension Mem0Contracts.API.V2.Profiles.Jobs.Request {
-    public struct CreateHeaders: Hashable, Sendable, HTTP.Header.Record {
+    public struct CreateHeaders: Hashable, HTTP.Header.Record {
         public var idempotencyKey: String
 
         public init(idempotencyKey: String) {

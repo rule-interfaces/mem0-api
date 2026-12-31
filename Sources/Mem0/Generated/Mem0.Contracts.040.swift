@@ -25,8 +25,7 @@ extension Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Memory.Sour
         .get
         "api/v1/orgs/organizations"
         \.orgId
-        "projects"
-        \.projectId
+        HTTP.Segment.Value<String>(after: "projects")
         "dream/memory"
         \.memoryId
         "sources"

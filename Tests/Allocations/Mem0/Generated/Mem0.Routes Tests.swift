@@ -21,8 +21,8 @@
             Self.record("Mem0Contracts.API.V1.Memories.GetQuery.route", expected: 2) { Benchmark.consume(Mem0Contracts.API.V1.Memories.GetQuery.route) }
             Self.record("Mem0Contracts.API.V1.Memories.Create.route", expected: 2) { Benchmark.consume(Mem0Contracts.API.V1.Memories.Create.route) }
             Self.record("Mem0Contracts.API.V1.Memories.DeleteQuery.route", expected: 2) { Benchmark.consume(Mem0Contracts.API.V1.Memories.DeleteQuery.route) }
-            Self.record("Mem0Contracts.API.V1.Memories.GetEntityType.route", expected: 2) { Benchmark.consume(Mem0Contracts.API.V1.Memories.GetEntityType.route) }
-            Self.record("Mem0Contracts.API.V1.Memories.GetMemoryId.route", expected: 2) { Benchmark.consume(Mem0Contracts.API.V1.Memories.GetMemoryId.route) }
+            Self.record("Mem0Contracts.API.V1.Memories.GetEntityType.route", expected: 3) { Benchmark.consume(Mem0Contracts.API.V1.Memories.GetEntityType.route) }
+            Self.record("Mem0Contracts.API.V1.Memories.GetMemoryId.route", expected: 3) { Benchmark.consume(Mem0Contracts.API.V1.Memories.GetMemoryId.route) }
             Self.record("Mem0Contracts.API.V1.Memories.Replace.route", expected: 2) { Benchmark.consume(Mem0Contracts.API.V1.Memories.Replace.route) }
             Self.record("Mem0Contracts.API.V1.Memories.DeleteMemoryId.route", expected: 2) { Benchmark.consume(Mem0Contracts.API.V1.Memories.DeleteMemoryId.route) }
             Self.record("Mem0Contracts.API.V1.Runs.Create.route", expected: 2) { Benchmark.consume(Mem0Contracts.API.V1.Runs.Create.route) }
@@ -77,13 +77,13 @@
             Self.record("Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Activity.Get.route", expected: 4) {
                 Benchmark.consume(Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Activity.Get.route)
             }
-            Self.record("Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Runs.Memories.Get.route", expected: 5) {
+            Self.record("Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Runs.Memories.Get.route", expected: 4) {
                 Benchmark.consume(Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Runs.Memories.Get.route)
             }
             Self.record("Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Runs.Get.route", expected: 4) {
                 Benchmark.consume(Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Runs.Get.route)
             }
-            Self.record("Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Memory.Sources.Get.route", expected: 5) {
+            Self.record("Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Memory.Sources.Get.route", expected: 4) {
                 Benchmark.consume(Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Memory.Sources.Get.route)
             }
             Self.record("Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Preview.Create.route", expected: 4) {

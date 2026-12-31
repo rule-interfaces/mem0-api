@@ -14,6 +14,7 @@ extension Mem0.Path.V1 {
 }
 
 extension Mem0.Path.V1.Memories {
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func get(
         userId: String? = nil,
         agentId: String? = nil,
@@ -52,8 +53,9 @@ extension Mem0.Path.V1.Memories {
         )
     }
 
+    @available(*, deprecated, message: "The description marks this call as deprecated.")
     public func create(
-        messages: [[String: String]]? = nil,
+        messages: [[String: String?]]? = nil,
         agentId: String? = nil,
         userId: String? = nil,
         appId: String? = nil,

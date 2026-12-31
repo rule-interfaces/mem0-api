@@ -82,6 +82,7 @@ extension Mem0Contracts.API.V1.Memories.GetEntityType: HTTP.Operation {
     @HTTP.Route<Input>.Builder
     public static var route: HTTP.Route<Input> {
         .get
+        HTTP.Segments.Except("v1/memories/{}/history/")
         "v1/memories"
         \.entityType
         \.entityId
@@ -94,6 +95,7 @@ extension Mem0Contracts.API.V1.Memories.GetMemoryId: HTTP.Operation {
     @HTTP.Route<Input>.Builder
     public static var route: HTTP.Route<Input> {
         .get
+        HTTP.Segments.Except("v1/memories/events/")
         "v1/memories"
         HTTP.Segment.form(Coder::Coder.Text<IETF.RFC.`9562`.UUID>.self)
         HTTP.Segment("")
@@ -184,7 +186,7 @@ extension Mem0Contracts.API.V1.Memories.Request {
 extension Mem0Contracts.API.V1.Memories.Request {
     @Coded(keys: .snake, nulls: .omitted)
     public struct Create: Hashable, Sendable, JSON.Coded {
-        public var messages: [[String: String]]?
+        public var messages: [[String: String?]]?
         public var agentId: String?
         public var userId: String?
         public var appId: String?
@@ -206,7 +208,7 @@ extension Mem0Contracts.API.V1.Memories.Request {
         public var version: String?
 
         public init(
-            messages: [[String: String]]? = nil,
+            messages: [[String: String?]]? = nil,
             agentId: String? = nil,
             userId: String? = nil,
             appId: String? = nil,
@@ -345,7 +347,7 @@ extension Mem0Contracts.API.V1.Memories.Reply {
 }
 
 extension Mem0Contracts.API.V1.Memories.Reply {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct GetEntityType: Hashable, Sendable, JSON.Coded {
         public var count: Int64
         public var results: [Mem0Contracts.API.V1.Memories.Reply.GetEntityType.Results]
@@ -596,7 +598,7 @@ extension Mem0Contracts.API.V1.Memories.Reply.GetQuery {
 }
 
 extension Mem0Contracts.API.V1.Memories.Reply.GetQuery {
-    @Coded(keys: .snake, nulls: .omitted)
+    @Coded(keys: .snake)
     public struct Object: Hashable, Sendable, JSON.Coded {
         public var count: Int64
         public var results: [Mem0Contracts.API.V1.Memories.Reply.GetQuery.Object.Results]

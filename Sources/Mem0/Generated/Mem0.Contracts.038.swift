@@ -33,8 +33,7 @@ extension Mem0Contracts.API.Api.V1.Orgs.Organizations.Projects.Dream.Runs.Memori
         .get
         "api/v1/orgs/organizations"
         \.orgId
-        "projects"
-        \.projectId
+        HTTP.Segment.Value<String>(after: "projects")
         "dream/runs"
         \.runId
         "memories"
