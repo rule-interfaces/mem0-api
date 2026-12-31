@@ -1,0 +1,11 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/mem0ai/mem0/main/docs/openapi.json",
+    "file": "Tests/Fixtures/openapi.json"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mem0ai/mem0/main/LICENSE",
+    "file": "Tests/Fixtures/openapi.LICENSE",
+    "unchanged": true
+  }
+]
