@@ -6,7 +6,7 @@ This package is independent of Mem0: it is not made, checked or endorsed by the 
 
 Class: composition.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 The API description `Tests/Fixtures/openapi.json` keeps its vendor's licence, Apache 2.0 (`Tests/Fixtures/openapi.LICENSE`, with `Tests/Fixtures/NOTICE.md`). Our AGPL and commercial licence cover only what we add.
 
