@@ -5,6 +5,7 @@ import HTTP_Router_Interface
 import JSON
 import Mem0
 import Mem0_Test_Support
+import Standard_Library_Extensions_Test_Support
 import Testing
 
 extension Mem0.API {
@@ -111,7 +112,7 @@ extension Mem0.API.Test.Unit {
     }
 
     @Test(
-        .timeLimit(.minutes(1)),
+        .hang,
         arguments: [
             #"{"error":"limit must be <= 200"}"#,
             #"{"message":"limit must be <= 200"}"#,
