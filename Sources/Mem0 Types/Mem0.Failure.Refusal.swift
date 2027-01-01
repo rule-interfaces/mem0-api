@@ -40,13 +40,13 @@ extension Mem0.Failure.Refusal: Coding {
             buffer.content = nil
             return
         }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Mem0.Failure.Explanation.coder.serialize(Mem0.Failure.Explanation(message: reason), into: &text)
+            text = try Mem0.Failure.Explanation.coder.serialize(Mem0.Failure.Explanation(message: reason))
         } catch {
             throw .unprintable
         }
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
